@@ -197,6 +197,7 @@
   </ItemGroup>
   <ItemGroup>
     <PRIResource Include="Strings\en-US\Resources.resw" />
+    <PRIResource Include="Strings\zh-CN\Resources.resw" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="SRUpscale.rc" />
@@ -268,3 +269,4 @@
     <Copy SourceFiles="$(PkgWebView2)..\..\NOTICE.txt" DestinationFiles="$(OutDir)licenses\WebView2-NOTICE.txt" SkipUnchangedFiles="true" />
   </Target>
 </Project>
+
