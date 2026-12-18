@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true"><xsd:complexType><xsd:choice maxOccurs="unbounded">
+      <xsd:element name="data"><xsd:complexType><xsd:sequence>
+        <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+        <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+      </xsd:sequence><xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+      <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" /><xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+      <xsd:attribute ref="xml:space" /></xsd:complexType></xsd:element>
+    </xsd:choice></xsd:complexType></xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AboutSection.Text" xml:space="preserve"><value>关于</value></data>
+  <data name="AboutText" xml:space="preserve"><value>在 NVIDIA 显卡上进行图像放大。MIT 许可协议。</value></data>
+  <data name="AboutTitleFormat" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="ActualButton.Content" xml:space="preserve"><value>100%</value></data>
+  <data name="ActualButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>缩放到 100%</value></data>
+  <data name="AfterLabelText.Text" xml:space="preserve"><value>之后</value></data>
+  <data name="AppTitle" xml:space="preserve"><value>SR Upscale</value></data>
+  <data name="ApplySettingsButton" xml:space="preserve"><value>应用设置</value></data>
+  <data name="BeforeLabelText.Text" xml:space="preserve"><value>之前</value></data>
+  <data name="CancelButtonText" xml:space="preserve"><value>取消</value></data>
+  <data name="ChooseFolderCommand" xml:space="preserve"><value>选择文件夹...</value></data>
+  <data name="ChooseVaeFolderCommand" xml:space="preserve"><value>选择 VAE 文件夹...</value></data>
+  <data name="ColorFixAdaIN.Content" xml:space="preserve"><value>AdaIN</value></data>
+  <data name="ColorFixCombo.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>色彩修复</value></data>
+  <data name="ColorFixLabel.Text" xml:space="preserve"><value>色彩修复</value></data>
+  <data name="ColorFixNone.Content" xml:space="preserve"><value>无</value></data>
+  <data name="ColorFixWavelet.Content" xml:space="preserve"><value>小波</value></data>
+  <data name="ConditionAlways.Content" xml:space="preserve"><value>始终</value></data>
+  <data name="ConditionOnlyIfLarger.Content" xml:space="preserve"><value>仅当更大时</value></data>
+  <data name="ConditionOnlyIfSmaller.Content" xml:space="preserve"><value>仅当更小时</value></data>
+  <data name="CopyStatus" xml:space="preserve"><value>正在复制结果…</value></data>
+  <data name="CreateFolderFailedMessage" xml:space="preserve"><value>程序的模型文件夹 {0} 不存在且无法创建:{1}。请在其他位置为模型选择文件夹,或将 SR Upscale 移动到可写入的文件夹。</value></data>
+  <data name="CreateFolderFailedTitle" xml:space="preserve"><value>无法创建模型文件夹</value></data>
+  <data name="CreativityLabel.Text" xml:space="preserve"><value>创造力</value></data>
+  <data name="CreativitySlider.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve"><value>放大器生成多少新的细节。越低越接近原图;越高会添加毛孔、毛发和纹理,同时也会锐化图中已有的噪点。</value></data>
+  <data name="CreativitySlider.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>创造力</value></data>
+  <data name="CreativityValueBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>创造力数值</value></data>
+  <data name="DiceButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>新的随机种子</value></data>
+  <data name="DiceButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>新的随机种子</value></data>
+  <data name="DividerName" xml:space="preserve"><value>前后对比分隔线</value></data>
+  <data name="DownloadBf16Command" xml:space="preserve"><value>下载 BF16 模型 ({0})...</value></data>
+  <data name="DownloadButton" xml:space="preserve"><value>下载 ({0})</value></data>
+  <data name="DownloadCancel" xml:space="preserve"><value>取消</value></data>
+  <data name="DownloadConnecting" xml:space="preserve"><value>{0}:正在连接…</value></data>
+  <data name="DownloadInt8Command" xml:space="preserve"><value>下载 INT8 模型 ({0})...</value></data>
+  <data name="DownloadNameBf16" xml:space="preserve"><value>BF16 模型</value></data>
+  <data name="DownloadNameInt8" xml:space="preserve"><value>INT8 模型</value></data>
+  <data name="DownloadNameVae" xml:space="preserve"><value>VAE</value></data>
+  <data name="DownloadPause" xml:space="preserve"><value>暂停</value></data>
+  <data name="DownloadPaused" xml:space="preserve"><value>{0}:已暂停,进度 {1}/{2}</value></data>
+  <data name="DownloadProgress" xml:space="preserve"><value>{0}:{1}/{2},{3}/s,剩余约 {4}</value></data>
+  <data name="DownloadProgressPlain" xml:space="preserve"><value>{0}:{1}/{2}</value></data>
+  <data name="DownloadQueued" xml:space="preserve"><value>{0}:等待中</value></data>
+  <data name="DownloadResume" xml:space="preserve"><value>继续</value></data>
+  <data name="DownloadRetry" xml:space="preserve"><value>重试</value></data>
+  <data name="DownloadStopped" xml:space="preserve"><value>{0}:已停止,进度 {1}/{2}</value></data>
+  <data name="DownloadVaeCommand" xml:space="preserve"><value>下载 VAE ({0})...</value></data>
+  <data name="DownloadVerifying" xml:space="preserve"><value>{0}:正在校验文件,{1}%</value></data>
+  <data name="DropCaptionAdd" xml:space="preserve"><value>添加到队列</value></data>
+  <data name="DropCaptionOpen" xml:space="preserve"><value>打开</value></data>
+  <data name="EjectButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>卸载模型</value></data>
+  <data name="EjectButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>卸载模型并释放显存和主机内存</value></data>
+  <data name="EmptyHintText" xml:space="preserve"><value>将图片或文件夹拖到本窗口任意位置,或使用“打开”。</value></data>
+  <data name="EngineMissingMessage" xml:space="preserve"><value>程序文件夹中没有 srupengine.dll。请重新复制整个 SR Upscale 文件夹。</value></data>
+  <data name="EngineMissingTitle" xml:space="preserve"><value>找不到引擎</value></data>
+  <data name="EngineNote.Text" xml:space="preserve"><value>关闭 FlashAttention-2 时使用参考实现的注意力内核。关闭融合 INT8 内核时,INT8 检查点在加载时会被展开为 BF16。更改这些设置会丢弃已计算的图块。</value></data>
+  <data name="EngineSection.Text" xml:space="preserve"><value>引擎</value></data>
+  <data name="EngineUnusableMessage" xml:space="preserve"><value>无法加载 srupengine.dll({0})。请重新复制整个 SR Upscale 文件夹。</value></data>
+  <data name="EngineUnusableTitle" xml:space="preserve"><value>引擎无法启动</value></data>
+  <data name="EngineVersionMessage" xml:space="preserve"><value>此 srupengine.dll 的接口版本为 {0},而此 SR Upscale 需要版本 {1}。请重新复制整个 SR Upscale 文件夹。</value></data>
+  <data name="ErrorNoGraphicsMemory" xml:space="preserve"><value>显存不足</value></data>
+  <data name="ErrorNoHostMemory" xml:space="preserve"><value>系统内存不足</value></data>
+  <data name="ErrorNoModel" xml:space="preserve"><value>未加载模型</value></data>
+  <data name="ErrorUnreadable" xml:space="preserve"><value>无法读取图像</value></data>
+  <data name="ErrorWrite" xml:space="preserve"><value>无法写入:{0}</value></data>
+  <data name="FidelityLabel.Text" xml:space="preserve"><value>保真度</value></data>
+  <data name="FidelitySlider.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve"><value>0 为纯放大结果,1 为用双三次插值放大的原图</value></data>
+  <data name="FidelitySlider.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>保真度</value></data>
+  <data name="FidelityValueBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>保真度数值</value></data>
+  <data name="FilesInParallelLabel.Text" xml:space="preserve"><value>并行文件数</value></data>
+  <data name="FilterAllFiles" xml:space="preserve"><value>所有文件</value></data>
+  <data name="FilterImages" xml:space="preserve"><value>图像</value></data>
+  <data name="FilterPng" xml:space="preserve"><value>PNG 图像</value></data>
+  <data name="FitButton.Content" xml:space="preserve"><value>适应</value></data>
+  <data name="FitButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>缩放以适应</value></data>
+  <data name="FitCrop.Content" xml:space="preserve"><value>裁剪</value></data>
+  <data name="FitProportional.Content" xml:space="preserve"><value>等比</value></data>
+  <data name="FitStretch.Content" xml:space="preserve"><value>拉伸</value></data>
+  <data name="FlashAttentionSwitch.Header" xml:space="preserve"><value>FlashAttention-2</value></data>
+  <data name="FlashAttentionSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>FlashAttention-2</value></data>
+  <data name="FolderMissingMessage" xml:space="preserve"><value>模型文件夹 {0} 不存在。如果它位于未连接的驱动器上,请连接该驱动器;否则请选择其他文件夹。</value></data>
+  <data name="FolderMissingTitle" xml:space="preserve"><value>找不到模型文件夹</value></data>
+  <data name="HostMemoryWarning" xml:space="preserve"><value>此图片可能无法放入内存:需要约 {0},可用 {1}。</value></data>
+  <data name="IncludeSkippedButton.Content" xml:space="preserve"><value>包含它们</value></data>
+  <data name="Int8AttentionSwitch.Header" xml:space="preserve"><value>INT8 注意力(近似,更快)</value></data>
+  <data name="Int8AttentionSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>INT8 注意力</value></data>
+  <data name="Int8FusedSwitch.Header" xml:space="preserve"><value>融合 INT8 内核(INT8 检查点)</value></data>
+  <data name="Int8FusedSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>融合 INT8 内核</value></data>
+  <data name="ModelCombo.PlaceholderText" xml:space="preserve"><value>无模型</value></data>
+  <data name="ModelCombo.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>模型检查点</value></data>
+  <data name="ModelComboEmpty" xml:space="preserve"><value>无模型:请选择文件夹或下载</value></data>
+  <data name="ModelComboFolderMissing" xml:space="preserve"><value>找不到文件夹:{0}</value></data>
+  <data name="ModelComboPlaceholder" xml:space="preserve"><value>无模型</value></data>
+  <data name="ModelHeader.Text" xml:space="preserve"><value>模型</value></data>
+  <data name="ModelList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>模型文件</value></data>
+  <data name="ModelListEmpty" xml:space="preserve"><value>未找到模型文件。请将 .safetensors 文件放入模型文件夹,或选择其他文件夹。</value></data>
+  <data name="ModelMemoryWarning" xml:space="preserve"><value>显卡可用显存可能不足:此模型需要约 {0},可用 {1}。</value></data>
+  <data name="ModelNone" xml:space="preserve"><value>无模型</value></data>
+  <data name="ModelProblemHostMemory" xml:space="preserve"><value>系统内存不足</value></data>
+  <data name="ModelProblemMemory" xml:space="preserve"><value>显存不足</value></data>
+  <data name="ModelScaleFallback" xml:space="preserve"><value>此模型不支持 {0};将使用 2x。</value></data>
+  <data name="ModelStatusCannotCreate" xml:space="preserve"><value>无法创建文件夹 {0}</value></data>
+  <data name="ModelStatusEjected" xml:space="preserve"><value>已卸载。再次点击“卸载”或点击“放大”即可重新加载。</value></data>
+  <data name="ModelStatusEjecting" xml:space="preserve"><value>正在卸载…</value></data>
+  <data name="ModelStatusFailed" xml:space="preserve"><value>未加载:{0}</value></data>
+  <data name="ModelStatusFolderMissing" xml:space="preserve"><value>找不到文件夹:{0}</value></data>
+  <data name="ModelStatusLoaded" xml:space="preserve"><value>已加载,{0} 在显卡上</value></data>
+  <data name="ModelStatusLoadedPlain" xml:space="preserve"><value>已加载</value></data>
+  <data name="ModelStatusLoading" xml:space="preserve"><value>正在加载模型…{0}%</value></data>
+  <data name="ModelStatusNoEngine" xml:space="preserve"><value>引擎不可用</value></data>
+  <data name="ModelStatusNoVae" xml:space="preserve"><value>未找到 VAE</value></data>
+  <data name="ModelStatusNone" xml:space="preserve"><value>模型文件夹中没有模型</value></data>
+  <data name="ModelStatusNotLoaded" xml:space="preserve"><value>未加载</value></data>
+  <data name="ModelStatusScanning" xml:space="preserve"><value>正在查找模型…</value></data>
+  <data name="ModelsFolderBox.Header" xml:space="preserve"><value>模型文件夹</value></data>
+  <data name="ModelsFolderBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>模型文件夹</value></data>
+  <data name="ModelsFolderBrowse.Content" xml:space="preserve"><value>浏览...</value></data>
+  <data name="ModelsFolderBrowse.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>选择模型文件夹</value></data>
+  <data name="ModelsFolderReset.Content" xml:space="preserve"><value>默认</value></data>
+  <data name="ModelsFolderReset.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>使用程序旁边的模型文件夹</value></data>
+  <data name="ModelsSection.Text" xml:space="preserve"><value>模型</value></data>
+  <data name="MsgCopied" xml:space="preserve"><value>结果已复制到剪贴板。</value></data>
+  <data name="MsgCopyFailed" xml:space="preserve"><value>无法复制结果:{0}</value></data>
+  <data name="MsgDeviceLost" xml:space="preserve"><value>显卡停止响应,模型已卸载。点击“放大”可重新加载。</value></data>
+  <data name="MsgDownloadCannotWrite" xml:space="preserve"><value>无法将 {0} 保存到 {1}:{2}。</value></data>
+  <data name="MsgDownloadDamaged" xml:space="preserve"><value>下载的 {0} 已损坏:校验和不匹配。文件已删除。</value></data>
+  <data name="MsgDownloadDiskFull" xml:space="preserve"><value>{1} 中保存 {0} 的磁盘空间不足:需要 {2},可用 {3}。</value></data>
+  <data name="MsgDownloadDone" xml:space="preserve"><value>{0} 已下载完成。</value></data>
+  <data name="MsgDownloadHttp" xml:space="preserve"><value>服务器拒绝了 {0} 的下载({1})。</value></data>
+  <data name="MsgDownloadNetwork" xml:space="preserve"><value>{0} 的下载已中断:{1}。点击“继续”后会从中断处接着下载。</value></data>
+  <data name="MsgEngineChoices" xml:space="preserve"><value> 生成时使用注意力 {0} 和 INT8 路径 {1};此处的引擎设置会被保留。</value></data>
+  <data name="MsgHostMemory" xml:space="preserve"><value>系统内存不足,因此未使用显卡。请关闭占用大量内存的程序或文件,然后重试。</value></data>
+  <data name="MsgMissingMany" xml:space="preserve"><value>有 {0} 个项目未找到。</value></data>
+  <data name="MsgMissingOne" xml:space="preserve"><value>未找到“{0}”。</value></data>
+  <data name="MsgModelLoadFailed" xml:space="preserve"><value>无法加载模型:{0}</value></data>
+  <data name="MsgModelNoMemory" xml:space="preserve"><value>可用显存不足,无法加载模型:需要约 {0},可用 {1}。请关闭使用显卡的程序{2},然后点击“放大”重试。</value></data>
+  <data name="MsgModelNotInstalled" xml:space="preserve"><value> 生成时使用了 {0},但该组件未安装;将使用 {1}。</value></data>
+  <data name="MsgNoEngineYet" xml:space="preserve"><value>引擎正在启动。</value></data>
+  <data name="MsgNoImagesInFolder" xml:space="preserve"><value>在“{0}”中未找到图像。</value></data>
+  <data name="MsgNoModelToRun" xml:space="preserve"><value>没有可用于放大的模型。请选择模型文件所在文件夹,或下载模型:两者都在模型列表中。</value></data>
+  <data name="MsgNotImageOne" xml:space="preserve"><value>Windows 无法将“{0}”作为图像打开。</value></data>
+  <data name="MsgNotImagesMany" xml:space="preserve"><value>有 {0} 个文件不是 Windows 可打开的图像,已跳过。</value></data>
+  <data name="MsgNothingToCopy" xml:space="preserve"><value>目前没有可复制的结果。请先放大图片。</value></data>
+  <data name="MsgNothingToOpen" xml:space="preserve"><value>这里没有可作为图像打开的内容。</value></data>
+  <data name="MsgOnlyResultsInFolder" xml:space="preserve"><value>“{0}”中只有之前的结果。点击“包含它们”可再次放大。</value></data>
+  <data name="MsgPasteFailed" xml:space="preserve"><value>无法粘贴图片:{0}</value></data>
+  <data name="MsgPreviewFailed" xml:space="preserve"><value>无法计算预览:{0}</value></data>
+  <data name="MsgRestoreAfterRun" xml:space="preserve"><value>运行结束后即可应用设置。</value></data>
+  <data name="MsgResultDuringRun" xml:space="preserve"><value>{0} 是 SR Upscale 的结果。运行结束后即可应用其设置。</value></data>
+  <data name="MsgResultNewer" xml:space="preserve"><value>{0} 由更高版本的 SR Upscale 生成;其设置不会被应用。</value></data>
+  <data name="MsgResultRestored" xml:space="preserve"><value>这是一个 SR Upscale 结果。已从 {0} 恢复设置。</value></data>
+  <data name="MsgResultRestoredAlone" xml:space="preserve"><value>这是一个 SR Upscale 结果。已从 {0} 恢复设置;旁边未找到原图,因此按原样显示该图片。</value></data>
+  <data name="MsgRunNoMemory" xml:space="preserve"><value>可用显存不足,无法放大:需要约 {0},可用 {1}。请关闭使用显卡的程序,然后再次点击“放大”。</value></data>
+  <data name="MsgSaveFailed" xml:space="preserve"><value>无法保存 {0}:{1}</value></data>
+  <data name="MsgSavedAs" xml:space="preserve"><value>已保存为 {0}</value></data>
+  <data name="MsgTryInt8" xml:space="preserve"><value>,或选择占用显存更少的 INT8 模型</value></data>
+  <data name="NoModelMessage" xml:space="preserve"><value>请选择模型文件所在文件夹,或下载模型。INT8 模型占用显存更少,建议显存小于 16 GB 的显卡使用。</value></data>
+  <data name="NoModelTitle" xml:space="preserve"><value>找不到模型</value></data>
+  <data name="NoVaeMessage" xml:space="preserve"><value>该模型需要其 VAE 文件。请选择所在文件夹,或通过模型框下方的链接下载。</value></data>
+  <data name="NoticesHeader.Text" xml:space="preserve"><value>第三方声明</value></data>
+  <data name="NoticesMissing" xml:space="preserve"><value>程序文件夹中缺少 THIRD_PARTY_NOTICES.md。</value></data>
+  <data name="OfficialBf16Caption" xml:space="preserve"><value>需要约 {0} 显存。</value></data>
+  <data name="OfficialBf16Title" xml:space="preserve"><value>BF16 模型,官方</value></data>
+  <data name="OfficialInt8Caption" xml:space="preserve"><value>需要约 {0} 显存。建议显存小于 16 GB 的显卡使用。</value></data>
+  <data name="OfficialInt8Title" xml:space="preserve"><value>INT8 模型,官方</value></data>
+  <data name="OpenButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>打开图像</value></data>
+  <data name="OpenButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>打开图像 (Ctrl+O)</value></data>
+  <data name="OpenButtonText.Text" xml:space="preserve"><value>打开</value></data>
+  <data name="OpenDialogTitle" xml:space="preserve"><value>打开图像</value></data>
+  <data name="OpenFolderButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>打开文件夹</value></data>
+  <data name="OpenFolderButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>打开图像文件夹 (Ctrl+Shift+O)</value></data>
+  <data name="OpenFolderButtonText.Text" xml:space="preserve"><value>打开文件夹</value></data>
+  <data name="OpenFolderDialogTitle" xml:space="preserve"><value>打开图像文件夹</value></data>
+  <data name="OutputBesideImage.Content" xml:space="preserve"><value>保存在图片旁边</value></data>
+  <data name="OutputFolderBox.Header" xml:space="preserve"><value>输出文件夹</value></data>
+  <data name="OutputFolderBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>输出文件夹</value></data>
+  <data name="OutputFolderBrowse.Content" xml:space="preserve"><value>浏览...</value></data>
+  <data name="OutputFolderBrowse.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>选择输出文件夹</value></data>
+  <data name="OutputLocationRadios.Header" xml:space="preserve"><value>结果保存位置</value></data>
+  <data name="OutputLocationRadios.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>输出位置</value></data>
+  <data name="OutputOneFolder.Content" xml:space="preserve"><value>统一文件夹中</value></data>
+  <data name="OutputSection.Text" xml:space="preserve"><value>输出</value></data>
+  <data name="OverlapLabel.Text" xml:space="preserve"><value>图块重叠</value></data>
+  <data name="OverlapSlider.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>图块重叠</value></data>
+  <data name="OverlapValueBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>图块重叠数值</value></data>
+  <data name="PaneSplitter.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve"><value>拖动或使用左右方向键调整选项面板宽度。双击可重置。</value></data>
+  <data name="PaneSplitter.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>选项面板宽度</value></data>
+  <data name="ParallelBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve"><value>GPU 处理一个文件时,提前解码并延后写入的文件数量</value></data>
+  <data name="ParallelBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>并行文件数</value></data>
+  <data name="PastedName" xml:space="preserve"><value>粘贴的图像 {0}</value></data>
+  <data name="PickModelsFolderTitle" xml:space="preserve"><value>模型文件夹</value></data>
+  <data name="PickOutputFolderTitle" xml:space="preserve"><value>输出文件夹</value></data>
+  <data name="PickVaeFolderTitle" xml:space="preserve"><value>VAE 文件夹</value></data>
+  <data name="QueueClearItem.Text" xml:space="preserve"><value>全部清除</value></data>
+  <data name="QueueDone" xml:space="preserve"><value>,已完成 {0}</value></data>
+  <data name="QueueFilesMany" xml:space="preserve"><value>{0} 个文件</value></data>
+  <data name="QueueFilesOne" xml:space="preserve"><value>1 个文件</value></data>
+  <data name="QueueList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>队列</value></data>
+  <data name="QueueRemoveItem.Text" xml:space="preserve"><value>从队列中移除</value></data>
+  <data name="QueueScanning" xml:space="preserve"><value>正在查找图像...</value></data>
+  <data name="QueueShowInFolderItem.Text" xml:space="preserve"><value>在文件夹中显示</value></data>
+  <data name="QueueSkippedMany" xml:space="preserve"><value>,已跳过 {0} 个之前的结果</value></data>
+  <data name="QueueSkippedOne" xml:space="preserve"><value>,已跳过 1 个之前的结果</value></data>
+  <data name="QueueStateCancelled" xml:space="preserve"><value>已取消</value></data>
+  <data name="QueueStateDecoded" xml:space="preserve"><value>已解码,等待中</value></data>
+  <data name="QueueStateDecoding" xml:space="preserve"><value>正在解码</value></data>
+  <data name="QueueStateFailed" xml:space="preserve"><value>失败:{0}</value></data>
+  <data name="QueueStateFinished" xml:space="preserve"><value>已完成,未保存</value></data>
+  <data name="QueueStateRestored" xml:space="preserve"><value>放大的结果</value></data>
+  <data name="QueueStateResult" xml:space="preserve"><value>放大的结果,未找到原图</value></data>
+  <data name="QueueStateSaved" xml:space="preserve"><value>已保存</value></data>
+  <data name="QueueStateSaving" xml:space="preserve"><value>正在保存</value></data>
+  <data name="QueueStateTile" xml:space="preserve"><value>图块 {0}/{1}</value></data>
+  <data name="QueueStateWaiting" xml:space="preserve"><value>等待中</value></data>
+  <data name="RescanButton.Content" xml:space="preserve"><value>重新扫描</value></data>
+  <data name="ResizeConditionCombo.Header" xml:space="preserve"><value>条件</value></data>
+  <data name="ResizeConditionCombo.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>缩放条件</value></data>
+  <data name="ResizeExpander.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>放大前缩放</value></data>
+  <data name="ResizeFitCombo.Header" xml:space="preserve"><value>适应</value></data>
+  <data name="ResizeFitCombo.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>适应模式</value></data>
+  <data name="ResizeHeader.Text" xml:space="preserve"><value>放大前缩放</value></data>
+  <data name="ResizeHeight.Content" xml:space="preserve"><value>高度</value></data>
+  <data name="ResizeHeightBox.Header" xml:space="preserve"><value>高度</value></data>
+  <data name="ResizeHeightBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>目标高度(像素)</value></data>
+  <data name="ResizeLongestSide.Content" xml:space="preserve"><value>最长边</value></data>
+  <data name="ResizeModeCombo.Header" xml:space="preserve"><value>模式</value></data>
+  <data name="ResizeModeCombo.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>缩放模式</value></data>
+  <data name="ResizeNone.Content" xml:space="preserve"><value>无</value></data>
+  <data name="ResizeResult" xml:space="preserve"><value>{0},已缩放至 {1},已放大至 {2}</value></data>
+  <data name="ResizeResultNoImage" xml:space="preserve"><value>打开一张图片以查看结果尺寸。</value></data>
+  <data name="ResizeResultUnchanged" xml:space="preserve"><value>{0},未缩放,已放大至 {1}</value></data>
+  <data name="ResizeShortestSide.Content" xml:space="preserve"><value>最短边</value></data>
+  <data name="ResizeSideHeader" xml:space="preserve"><value>尺寸</value></data>
+  <data name="ResizeStateBoth" xml:space="preserve"><value>{0} x {1}</value></data>
+  <data name="ResizeStateHeight" xml:space="preserve"><value>高度 {0}</value></data>
+  <data name="ResizeStateLongest" xml:space="preserve"><value>最长边 {0}</value></data>
+  <data name="ResizeStateNone" xml:space="preserve"><value>无</value></data>
+  <data name="ResizeStateShortest" xml:space="preserve"><value>最短边 {0}</value></data>
+  <data name="ResizeStateWidth" xml:space="preserve"><value>宽度 {0}</value></data>
+  <data name="ResizeWidth.Content" xml:space="preserve"><value>宽度</value></data>
+  <data name="ResizeWidthAndHeight.Content" xml:space="preserve"><value>宽度和高度</value></data>
+  <data name="ResizeWidthBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>目标宽度(像素)</value></data>
+  <data name="ResizeWidthHeader" xml:space="preserve"><value>宽度</value></data>
+  <data name="RunEstimate" xml:space="preserve"><value>{0},约 {1}</value></data>
+  <data name="RunEstimateDone" xml:space="preserve"><value>{0},全部已计算</value></data>
+  <data name="RunProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>进度</value></data>
+  <data name="RunStatusCancelled" xml:space="preserve"><value>已取消</value></data>
+  <data name="RunStatusDone" xml:space="preserve"><value>完成:已放大 {0}</value></data>
+  <data name="RunStatusDoneFailed" xml:space="preserve"><value>完成:已放大 {0}/{1}</value></data>
+  <data name="RunStatusLoading" xml:space="preserve"><value>正在加载模型…</value></data>
+  <data name="RunStatusPreparing" xml:space="preserve"><value>正在读取 {0}…</value></data>
+  <data name="RunStatusSaving" xml:space="preserve"><value>正在保存 {0}…</value></data>
+  <data name="RunStatusTile" xml:space="preserve"><value>{0}:图块 {1}/{2}</value></data>
+  <data name="RunStatusTileLeft" xml:space="preserve"><value>{0}:图块 {1}/{2},剩余约 {3}</value></data>
+  <data name="SaveAsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>另存为</value></data>
+  <data name="SaveAsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>将显示的结果另存为 (Ctrl+S)</value></data>
+  <data name="SaveAsButtonText.Text" xml:space="preserve"><value>另存为</value></data>
+  <data name="SaveAsTitle" xml:space="preserve"><value>保存放大的图像</value></data>
+  <data name="SaveAutoSwitch.OffContent" xml:space="preserve"><value>关</value></data>
+  <data name="SaveAutoSwitch.OnContent" xml:space="preserve"><value>开</value></data>
+  <data name="SaveAutoSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>自动保存</value></data>
+  <data name="SaveAutomaticallyLabel.Text" xml:space="preserve"><value>自动保存</value></data>
+  <data name="Scale1Button.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>1 倍缩放</value></data>
+  <data name="Scale2Button.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>2 倍缩放</value></data>
+  <data name="Scale4Button.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>4 倍缩放</value></data>
+  <data name="ScaleLabel.Text" xml:space="preserve"><value>缩放倍数</value></data>
+  <data name="ScaleSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>缩放倍数</value></data>
+  <data name="SeedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.HelpText" xml:space="preserve"><value>整数,或填 -1 表示每次放大都使用新的随机种子</value></data>
+  <data name="SeedBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>随机种子</value></data>
+  <data name="SeedLabel.Text" xml:space="preserve"><value>随机种子</value></data>
+  <data name="SeedUsed" xml:space="preserve"><value>使用的种子:{0}</value></data>
+  <data name="SettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>设置</value></data>
+  <data name="SettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>设置</value></data>
+  <data name="SettingsClose" xml:space="preserve"><value>关闭</value></data>
+  <data name="SettingsSections.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>设置分组</value></data>
+  <data name="SettingsTitle" xml:space="preserve"><value>设置</value></data>
+  <data name="SharpenBilateral.Content" xml:space="preserve"><value>边缘感知(双边)</value></data>
+  <data name="SharpenDeconvolution.Content" xml:space="preserve"><value>反卷积</value></data>
+  <data name="SharpenHighPass.Content" xml:space="preserve"><value>高通滤波</value></data>
+  <data name="SharpenLabel.Text" xml:space="preserve"><value>锐化</value></data>
+  <data name="SharpenMethodCombo.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>锐化方法</value></data>
+  <data name="SharpenMethodLabel.Text" xml:space="preserve"><value>方法</value></data>
+  <data name="SharpenSlider.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>锐化强度</value></data>
+  <data name="SharpenUnsharp.Content" xml:space="preserve"><value>反锐化掩模</value></data>
+  <data name="SharpenValueBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>锐化数值</value></data>
+  <data name="SharpenWavelet.Content" xml:space="preserve"><value>小波 / 多尺度</value></data>
+  <data name="SuffixBox.Header" xml:space="preserve"><value>后缀</value></data>
+  <data name="SuffixBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>文件名后缀</value></data>
+  <data name="SuffixExample" xml:space="preserve"><value>photo.jpg 变为 photo_{0}.png,再次放大为 photo_{0}_2.png。文件夹中以 _{0} 结尾的文件会被跳过。</value></data>
+  <data name="ThemeDarkButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>深色主题</value></data>
+  <data name="ThemeDarkButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>深色主题</value></data>
+  <data name="ThemeLightButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>浅色主题</value></data>
+  <data name="ThemeLightButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>浅色主题</value></data>
+  <data name="ThemeSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>主题</value></data>
+  <data name="ThemeSystemButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>系统主题</value></data>
+  <data name="ThemeSystemButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>跟随 Windows 主题</value></data>
+  <data name="TileCapBox.Header" xml:space="preserve"><value>最多预览图块数</value></data>
+  <data name="TileCapBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>视口下方最多计算的预览图块数</value></data>
+  <data name="TileCount" xml:space="preserve"><value>{0} 个图块</value></data>
+  <data name="TileCountOne" xml:space="preserve"><value>1 个图块</value></data>
+  <data name="UndoButton" xml:space="preserve"><value>撤销</value></data>
+  <data name="UpscaleButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>放大</value></data>
+  <data name="UpscaleButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>放大所有等待中的文件 (Ctrl+Enter)</value></data>
+  <data name="UpscaleButtonText.Text" xml:space="preserve"><value>放大</value></data>
+  <data name="UpscaleHeader.Text" xml:space="preserve"><value>放大</value></data>
+  <data name="UseAppModelsFolder" xml:space="preserve"><value>使用程序的模型文件夹</value></data>
+  <data name="UseAsSourceButton" xml:space="preserve"><value>用作源图</value></data>
+  <data name="VaeFolderAuto.Content" xml:space="preserve"><value>自动查找</value></data>
+  <data name="VaeFolderAuto.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>再次在模型文件夹旁边查找 VAE</value></data>
+  <data name="VaeFolderBox.Header" xml:space="preserve"><value>VAE 文件夹</value></data>
+  <data name="VaeFolderBox.PlaceholderText" xml:space="preserve"><value>未找到</value></data>
+  <data name="VaeFolderBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>VAE 文件夹</value></data>
+  <data name="VaeFolderBrowse.Content" xml:space="preserve"><value>浏览...</value></data>
+  <data name="VaeFolderBrowse.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>选择 VAE 文件夹</value></data>
+  <data name="VaeRowMissing" xml:space="preserve"><value>VAE:未找到</value></data>
+  <data name="VaeRowMissingCaption" xml:space="preserve"><value>每个模型都需要它。</value></data>
+  <data name="VaeRowTitle" xml:space="preserve"><value>VAE,{0}</value></data>
+  <data name="ViewerLoading" xml:space="preserve"><value>正在读取 {0}...</value></data>
+  <data name="ViewerPanel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>图像查看器</value></data>
+  <data name="ViewerReduced" xml:space="preserve"><value>{0};缩小显示,{1}%</value></data>
+  <data name="ViewerSizeResult" xml:space="preserve"><value>{0}:{1} x {2},按原样显示的放大结果</value></data>
+  <data name="ViewerSizes" xml:space="preserve"><value>{0}:{1} x {2} 至 {3} x {4}</value></data>
+  <data name="ViewerStatusFit" xml:space="preserve"><value>适应,{0}%</value></data>
+  <data name="ViewerStatusZoom" xml:space="preserve"><value>{0}%</value></data>
+  <data name="ViewerTooLarge" xml:space="preserve"><value>“{0}”太大,可用内存无法显示。</value></data>
+  <data name="ViewerUnreadable" xml:space="preserve"><value>{0}:Windows 无法将此文件作为图像读取</value></data>
+</root>
